@@ -1,0 +1,19 @@
+# Build output
+build/
+*.exe
+*.o
+*.out
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Output files (don't want to track generated .txt)
+output.txt
